@@ -14,3 +14,8 @@ As a next step, you need the ip address of the computer on which foobar2000 is r
 
 Finally, install the remote controller from the Google Play Store. Start the app, and enter the app settings by tapping the settings button.
 
+![](https://github.com/deckerth/FoobarRemoteController2/blob/master/assets/Screenshot_20240507_203720.png)
+
+Choose the option "IP Address", and enter the previously noted IP address.
+
+
