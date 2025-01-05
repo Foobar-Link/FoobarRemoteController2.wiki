@@ -28,4 +28,10 @@ You can also add tracks to the playlist by pressing the add button. This opens a
 ### Settings
 * IP Address: By choosing this option you are directed to the device selection page where you can switch to another foobar player.
 * View Mode: This option allows you to change the layout of the playlist entries as well as the playback page. You have three choices. By choosing the custom layout, you can even design the layout yourself.
+This is done by dragging fields between two zones for the layout and other available fields.
+
+![Layout editor](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-151239_Trebuchet.png)
+
+By choosing a layout item you can change further details such as the font size.
+Finally you can switch to the preview tab to see the current experience. On the preview page you can navigate between two titles by using the buttons for next and previous track.
 
