@@ -1,7 +1,7 @@
 # Welcome to Foobar Link 
 ![Concept](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Concept_1024_500.png)
 
-With Foobar Link you can controll a foobar player with your Android smartphone.
+With Foobar Link you can controll a foobar player with your Android smartphone or tablet.
 
 ![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140357_Trebuchet%20small.png)
 ![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140335_Trebuchet%20small.png)
