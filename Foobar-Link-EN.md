@@ -3,8 +3,8 @@
 
 With Foobar Link you can controll a foobar player with your Android smartphone.
 
-|![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140357_Trebuchet%20small.png)|
-![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140335_Trebuchet%20small.png)|
+![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140357_Trebuchet%20small.png)
+![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140335_Trebuchet%20small.png)
 
 ## How to use the Remote Controller
 To use the app, you must add the Beefweb Remote Control component ([foo_beefweb](https://www.foobar2000.org/components/view/foo_beefweb)) to your foobar installation. Start foobar.
