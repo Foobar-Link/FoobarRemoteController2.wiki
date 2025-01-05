@@ -11,10 +11,6 @@ To use the app, you must add the Beefweb Remote Control component ([foo_beefweb]
 
 Install Foobar Link from the Google Play Store. After starting the app, you will be guided to the device selection page where you can choose your foobar player.
 
-![](https://github.com/deckerth/FoobarRemoteController2/blob/master/assets/Screenshot_20240507_203720.png)
-
-Choose the option "IP Address", and enter the previously noted IP address.
-
 ## Usage
 ### Now Playing
 This page shows the currently played track and offers the standard player buttons as well as buttons to control the replay behavior (repeat playback and shuffle).
@@ -23,5 +19,13 @@ This view shows the current playlist. By default, the album that contains the cu
 Each track has an info button that shows a popup with further track details.
 By tapping a track, its playback is started.
 
+Other playlists can be selected from the dowpdown list.
+
 You can also add tracks to the playlist by pressing the add button. This opens a file browser with all files of your music library. To use this function, you must specify the path to your music files in the beefweb plugin configuration.
+
+![Browser](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-145906_Trebuchet.png)
+
+### Settings
+* IP Address: By choosing this option you are directed to the device selection page where you can switch to another foobar player.
+* View Mode: This option allows you to change the layout of the playlist entries as well as the playback page. You have three choices. By choosing the custom layout, you can even design the layout yourself.
 
