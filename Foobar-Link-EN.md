@@ -16,3 +16,12 @@ Install Foobar Link from the Google Play Store. After starting the app, you will
 Choose the option "IP Address", and enter the previously noted IP address.
 
 ## Usage
+### Now Playing
+This page shows the currently played track and offers the standard player buttons as well as buttons to control the replay behavior (repeat playback and shuffle).
+### Playlist
+This view shows the current playlist. By default, the album that contains the current track is expanded so that all tracks are displayed. Other albums are collapsed. This automatic behavior can be switched off by pressing the auto expand toggle button.
+Each track has an info button that shows a popup with further track details.
+By tapping a track, its playback is started.
+
+You can also add tracks to the playlist by pressing the add button. This opens a file browser with all files of your music library. To use this function, you must specify the path to your music files in the beefweb plugin configuration.
+
