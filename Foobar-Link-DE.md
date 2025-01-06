@@ -17,7 +17,7 @@ Diese Seite zeigt den aktuell laufenden Track an. Mit den üblichen Steuerungsta
 ### Playlist
 Diese Seite zeigt die aktuelle Playlist. Mit der Default Einstellung ist jeweils das Album, das den aktuellen Track enthält, expandiert so dass alle Tracks angezeigt werden. Andere Alben sind minimiert. Dieses automatische Verhalten kann über den Knopf für automatische Track Verfolgung ausgeschaltet werden.
 Neben jedem Track wird ein Info-Knopf angezeigt mit dem weitere Details zum Track abgerufen werden können.
-Die Wiedergabe eines bestimmten Tracks kann durch Antippen gestartet werden.
+Die Wiedergabe eines bestimmten Tracks wird durch Antippen gestartet.
 
 Weitere Playlists erreichen Sie über das Auswahlfeld.
 
