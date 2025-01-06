@@ -26,7 +26,7 @@ Es ist auch möglich, weitere Tracks zur Playlist durch Drücken des Plus-Knopfs
 ![Browser](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-145906_Trebuchet.png)
 
 ### Einstellungen
-* **IP Adresse**: Durch antippen dieser Option gelangen Sie zur Geräteauswahl, wo Sie einen anderen foobar2000 Player auswählen können.
+* **IP Adresse**: Durch Antippen dieser Option gelangen Sie zur Geräteauswahl, wo Sie einen anderen foobar2000 Player auswählen können.
 * **Anzeigeformat**: Mit dieser Option können Sie das Layout der Playlist und der Wiedergabeseite beeinflussen. Sie haben drei Möglichkeiten. Durch Auswählen der Option "Angepasst" können Sie sogar das Layout selbst definieren. Dieses geschieht, indem Felder zwischen zwei Bereiche für die aktuell angezeigten Felder und die verfügbaren Felder verschoben werden. 
 
 ![Layout editor](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-151239_Trebuchet.png)
