@@ -1,37 +1,36 @@
-# Welcome to Foobar Link 
+# Willkommen zu Foobar Link 
 ![Concept](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Concept_1024_500.png)
 
-With Foobar Link you can controll a foobar player with your Android smartphone.
+Mit Foobar Link können Sie einen foobar2000 Player mit Ihrem Smartphone oder Tablet fernbedienen.
 
-|![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140357_Trebuchet%20small.png)|
-![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140335_Trebuchet%20small.png)|
+![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140357_Trebuchet%20small.png)
+![](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-140335_Trebuchet%20small.png)
 
-## How to use the Remote Controller
-To use the app, you must add the Beefweb Remote Control component ([foo_beefweb](https://www.foobar2000.org/components/view/foo_beefweb)) to your foobar installation. Start foobar.
+## Installation
+Um die App nutzen zu können müssen Sie die Beefweb Remote Control Komponente ([foo_beefweb](https://www.foobar2000.org/components/view/foo_beefweb)) in Ihrem foobar2000 Player installieren. Starten Sie anschließend Foobar.
 
-Install Foobar Link from the Google Play Store. After starting the app, you will be guided to the device selection page where you can choose your foobar player.
+Als nächstes installieren Sie Foobar Link aus dem Google Play Store. Nach dem Start der App werden Sie zur Geräteauswahl geleitet, wo Sie ihren foobar2000 Player auswählen können.
 
-## Usage
-### Now Playing
-This page shows the currently played track and offers the standard player buttons as well as buttons to control the replay behavior (repeat playback and shuffle).
+## Benutzung von Foobar Link
+### "Jetzt läuft"
+Diese Seite zeigt den aktuell laufenden Track an. Mit den üblichen Steuerungstasten können sie die Wiedergabe steuern. Sie können auch die Wiedergabeart (Wiederholung und Zufallswiedergabe) steuern.
 ### Playlist
-This view shows the current playlist. By default, the album that contains the current track is expanded so that all tracks are displayed. Other albums are collapsed. This automatic behavior can be switched off by pressing the auto expand toggle button.
-Each track has an info button that shows a popup with further track details.
-By tapping a track, its playback is started.
+Diese Seite zeigt die aktuelle Playlist. Mit der Default Einstellung ist jeweils das Album, das den aktuellen Track enthält, expandiert so dass alle Tracks angezeigt werden. Andere Alben sind minimiert. Dieses automatische Verhalten kann über den Knopf für automatische Track Verfolgung ausgeschaltet werden.
+Neben jedem Track wird ein Info-Knopf angezeigt mit dem weitere Details zum Track abgerufen werden können.
+Die Wiedergabe eines bestimmten Tracks kann durch Antippen gestartet werden.
 
-Other playlists can be selected from the dowpdown list.
+Weitere Playlists erreichen Sie über das Auswahlfeld.
 
-You can also add tracks to the playlist by pressing the add button. This opens a file browser with all files of your music library. To use this function, you must specify the path to your music files in the beefweb plugin configuration.
+Es ist auch möglich, weitere Tracks zur Playlist durch Drücken des Plus-Knopfs hinzuzufügen. Es öffnet sich ein Dateibrowser für die Dateien in Ihrer Musikbibliothek. Allerdings müssen Sie den Pfad zur Bibliothek in der Komponentenkonfiguration eingegeben haben, um diese Funktion nutzen zu können.
 
 ![Browser](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-145906_Trebuchet.png)
 
-### Settings
-* IP Address: By choosing this option you are directed to the device selection page where you can switch to another foobar player.
-* View Mode: This option allows you to change the layout of the playlist entries as well as the playback page. You have three choices. By choosing the custom layout, you can even design the layout yourself.
-This is done by dragging fields between two zones for the layout and other available fields.
+### Einstellungen
+* **IP Adresse**: Durch antippen dieser Option gelangen Sie zur Geräteauswahl, wo Sie einen anderen foobar2000 Player auswählen können.
+* **Anzeigeformat**: Mit dieser Option können Sie das Layout der Playlist und der Wiedergabeseite beeinflussen. Sie haben drei Möglichkeiten. Durch Auswählen der Option "Angepasst" können Sie sogar das Layout selbst definieren. Dieses geschieht, indem Felder zwischen zwei Bereiche für die aktuell angezeigten Felder und die verfügbaren Felder verschoben werden. 
 
 ![Layout editor](https://github.com/deckerth/FoobarRemoteController2/blob/KOTLIN_REHAUL/assets/Screenshot_20250105-151239_Trebuchet.png)
 
-By choosing a layout item you can change further details such as the font size.
-Finally you can switch to the preview tab to see the current experience. On the preview page you can navigate between two titles by using the buttons for next and previous track.
+Durch Antippen eines Feldes könne Sie weitere Eigenschaften wie z.B. die Schriftgröße, geändert werden.
+Um zu sehen, wie Ihr Layout in der App aussieht, wechseln Sie zur Vorschauseite. Auf der Vorschau für die Wiedergabeseite können Sie mit den Knöpfen für den nächsten bzw. vorherigen Track zischen zwei Titeln wechseln.
 
